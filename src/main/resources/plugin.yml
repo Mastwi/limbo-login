@@ -1,0 +1,29 @@
+name: AuthLimbo
+version: '${version}'
+main: pl.authlimbo.AuthLimboPlugin
+api-version: '26.3'
+author: you
+description: Rejestracja i logowanie graczy z limbo (bez zmiany pozycji gracza).
+
+commands:
+  register:
+    description: Zarejestruj konto
+    usage: /register <hasło> <powtórz hasło>
+    aliases: [reg]
+  login:
+    description: Zaloguj się
+    usage: /login <hasło>
+    aliases: [l]
+  changepassword:
+    description: Zmień hasło
+    usage: /changepassword <stare> <nowe>
+    aliases: [changepass]
+  authadmin:
+    description: Administracja AuthLimbo
+    usage: /authadmin <unregister|changepass|reload> ...
+    permission: authlimbo.admin
+
+permissions:
+  authlimbo.admin:
+    description: Dostęp do /authadmin
+    default: op

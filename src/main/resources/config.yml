@@ -1,0 +1,58 @@
+# ===== AuthLimbo =====
+min-password-length: 6
+max-password-length: 64
+max-login-attempts: 3
+login-timeout-seconds: 60
+
+# Automatyczne logowanie po ponownym wejściu z tego samego IP (w minutach, 0 = wyłączone)
+session-minutes: 0
+
+# Ukryj komunikaty o wejściu/wyjściu dopóki gracz się nie zaloguje
+hide-join-quit-messages: true
+
+# Limbo:
+#  teleport: false -> gracz stoi zamrożony w miejscu, w którym się wylogował (zawsze to samo miejsce)
+#  teleport: true  -> gracz jest przeniesiony w punkt limbo, a po zalogowaniu wraca na swoją pozycję
+limbo:
+  teleport: false
+  world: ""        # puste = domyślny świat (spawn)
+  x: 0.5
+  y: 200.0
+  z: 0.5
+
+# Komendy dozwolone przed zalogowaniem (bez "/")
+allowed-commands: [login, l, register, reg]
+
+messages:
+  prefix: "<gray>[<gold>Auth</gold>]</gray> "
+  register-prompt: "<yellow>Witaj! Zarejestruj się: <white>/register <hasło> <powtórz hasło>"
+  login-prompt: "<yellow>Zaloguj się: <white>/login <hasło>"
+  reminder-register: "<yellow>Zarejestruj się: <white>/register <hasło> <powtórz hasło>"
+  reminder-login: "<yellow>Zaloguj się: <white>/login <hasło>"
+  already-registered: "<red>Masz już konto. Użyj <white>/login <hasło>"
+  not-registered: "<red>Nie masz konta. Użyj <white>/register <hasło> <powtórz hasło>"
+  already-logged-in: "<red>Jesteś już zalogowany."
+  not-logged-in: "<red>Najpierw musisz się zalogować."
+  registered: "<green>Zarejestrowano i zalogowano. Miłej gry!"
+  logged-in: "<green>Zalogowano pomyślnie!"
+  session-login: "<green>Zalogowano automatycznie (sesja)."
+  wrong-password: "<red>Złe hasło! Pozostało prób: <white><remaining>"
+  too-many-attempts: "<red>Zbyt wiele nieudanych prób logowania."
+  timeout: "<red>Czas na zalogowanie minął."
+  password-mismatch: "<red>Hasła nie są takie same."
+  password-short: "<red>Hasło jest za krótkie (min. <min> znaków)."
+  password-long: "<red>Hasło jest za długie (max. <max> znaków)."
+  password-is-name: "<red>Hasło nie może być takie samo jak nick."
+  usage-register: "<red>Użycie: <white>/register <hasło> <powtórz hasło>"
+  usage-login: "<red>Użycie: <white>/login <hasło>"
+  usage-changepass: "<red>Użycie: <white>/changepassword <stare> <nowe>"
+  password-changed: "<green>Hasło zostało zmienione."
+  busy: "<red>Poczekaj chwilę..."
+  player-only: "<red>Tylko gracz może użyć tej komendy."
+  no-permission: "<red>Brak uprawnień."
+  admin-usage: "<red>Użycie: <white>/authadmin <unregister|changepass|reload>"
+  admin-unknown-player: "<red>Nie znaleziono konta: <white><player>"
+  admin-unregistered: "<green>Usunięto konto: <white><player>"
+  admin-changed: "<green>Zmieniono hasło gracza: <white><player>"
+  admin-reloaded: "<green>Konfiguracja przeładowana."
+  kicked-unregistered: "<red>Twoje konto zostało usunięte. Wejdź ponownie, aby się zarejestrować."
