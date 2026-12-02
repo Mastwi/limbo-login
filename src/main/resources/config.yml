@@ -14,7 +14,7 @@ hide-join-quit-messages: true
 #  teleport: false -> gracz stoi zamrożony w miejscu, w którym się wylogował (zawsze to samo miejsce)
 #  teleport: true  -> gracz jest przeniesiony w punkt limbo, a po zalogowaniu wraca na swoją pozycję
 limbo:
-  teleport: false
+  teleport: true
   world: ""        # puste = domyślny świat (spawn)
   x: 0.5
   y: 200.0
